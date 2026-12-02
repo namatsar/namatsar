@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nurarys Baibolat
+# 👋 Hi, I'm Nurarys 
 
 ### Aspiring AI Product Engineer | Full-Stack Development | AI-Assisted Engineering
 
